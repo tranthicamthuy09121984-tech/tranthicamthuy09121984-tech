@@ -1,5 +1,5 @@
 <h3 align="left">
-  <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/logo.png" width="22" style="vertical-align:middle; position:relative; top:7px;" />
+  <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/logo.png" width="25" style="vertical-align:middle; position:relative; top:7px;" />
   NguyezCodex
   <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/verification.png" width="22" style="vertical-align:middle; position:relative; top:7px;" />
 </h3>
