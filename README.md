@@ -1,15 +1,10 @@
-<div align="center">
-
-![Logo](https://images.weserv.nl/?url=raw.githubusercontent.com/tranthicamthuy09121984-tech/NguyezCodex---About/main/image/logo.png&w=200)
-
-</div>
+<h3 align="left">
+  <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/NguyezCodex---About/main/image/logo.png" width="28" style="vertical-align:middle;" />
+  <span style="font-size:24px; font-weight:bold;">NguyezCodex</span>
+  <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/verification.png" width="20" style="vertical-align:middle;" />
+</h3>
 
 # 👋 Xin chào, mình là Phúc Nguyên!
-<p align="left">
-  <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/NguyezCodex---About/main/image/logo.png" width="50" />
-  <span style="font-size:32px; font-weight:bold;">NguyezCodex</span>
-  <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/verification.png" width="30" />
-</p>
 
 ## ✨ Mình là ai?
 Mình là một người yêu thích lập trình, công nghệ và phát triển các ứng dụng web. Mình thích khám phá công nghệ mới, xây dựng dự án và chia sẻ những gì mình học được.
