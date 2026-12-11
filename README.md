@@ -1,16 +1,8 @@
-<table>
-  <tr>
-    <td valign="middle" style="border:none;">
-      <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/logo.png" width="32" />
-    </td>
-    <td valign="middle" style="border:none;">
-      <h3>NguyezCodex</h3>
-    </td>
-    <td valign="middle" style="border:none;">
-      <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/verification.png" width="22" />
-    </td>
-  </tr>
-</table>
+<h3 align="left">
+  <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/logo.png" width="32" style="vertical-align:middle; margin-bottom:4px;" />
+  NguyezCodex
+  <img src="https://raw.githubusercontent.com/tranthicamthuy09121984-tech/tranthicamthuy09121984-tech/refs/heads/main/.image/verification.png" width="22" style="vertical-align:middle; margin-bottom:4px;" />
+</h3>
 
 # 👋 Xin chào, mình là Phúc Nguyên!
 
